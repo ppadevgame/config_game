@@ -1,1 +1,494 @@
-{"configVersion":"2.0.0","updatedAt":"2026-12-13T08:21:50.999Z","lobby":{"name":"ZALO88","code":"Lobby_Zalo88","network":{"server":{"ja":"zalo88kr.com","ko":"zalo88kr.com","dev":"dev.com"},"apiPrefix":"v1"}},"domain":{"bundles":"https://cdn.cyphergames.casino/remote","bundleMode":"folder"},"cards":[{"code":"Sicbo7","name":"Tài xỉu thường không nổ hũ","bundleName":"Sicbo7","card":{"type":"full"},"category":0,"isShow":true},{"code":"Sicbo1","name":"Tài xỉu MD5 cân cửa","bundleName":"Sicbo1","card":{"type":"full"},"category":0,"isShow":true},{"code":"DragonTiger3","name":"Rồng hổ tứ linh","bundleName":"DragonTiger3","card":{"type":"full"},"category":0,"isShow":true},{"code":"Baccarat1","name":"Baccarat Cào","bundleName":"Baccarat1","card":{"type":"full"},"category":0,"isShow":true},{"code":"WebView3","name":"Evolution Gaming","bundleName":"WebView","card":{"type":"full"},"category":2,"isShow":true},{"code":"FanTan2","name":"Xóc đĩa VIP","bundleName":"FanTan2","card":{"type":"full"},"category":0,"isShow":true},{"code":"PrawnCrab1","name":"Bầu Cua Vip","bundleName":"PrawnCrab1","card":{"type":"full"},"category":0,"isShow":true},{"code":"WebView6","name":"Saba Sports","bundleName":"WebView","card":{"type":"full"},"category":1,"isShow":true},{"code":"WebView7","name":"SBO Bet","bundleName":"WebView","card":{"type":"full"},"category":1,"isShow":true},{"code":"WebView19","name":"Bóng 88 (Saba)","bundleName":"WebView","card":{"type":"full"},"category":1,"isShow":true},{"code":"Fish1","name":"Bắn cá","bundleName":"WebView","card":{"type":"full"},"category":0,"isShow":true},{"code":"Aviator1","name":"Aviator","bundleName":"Aviator1","card":{"type":"full"},"category":0,"isShow":true},{"code":"WebView5","name":"Đá Gà","bundleName":"WebView","card":{"type":"full"},"category":2,"isShow":true},{"code":"WebView23","name":"Jili","bundleName":"WebView","card":{"type":"full"},"category":2,"isShow":true},{"code":"FanTan1","name":"Xóc đĩa","bundleName":"FanTan1","card":{"type":"full"},"category":0,"isShow":true},{"code":"PrawnCrab2","name":"Bầu Cua mini","bundleName":"PrawnCrab2","card":{"type":"full"},"category":0,"isShow":true},{"code":"Plinko1","name":"Plinko X","bundleName":"Plinko1","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba10","name":"Cào Baccarat","bundleName":"Baccarat1","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Card1","name":"Đỏ đen 3 lá","bundleName":"Card1","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba2","name":"Xóc Đĩa","bundleName":"FanTan1","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba22","name":"Xóc Đĩa VIP","bundleName":"FanTan2","card":{"type":"mini"},"category":0,"isShow":true},{"code":"FanTan4","name":"Xóc đĩa 3 xu","bundleName":"FanTan4","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba9","name":"Xóc Đĩa Mini","bundleName":"","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba28","name":"Xóc Đĩa Đối Kháng","bundleName":"","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba25","name":"Tài Xỉu Sic Bo","bundleName":"","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Sicbo4","name":"Chẵn lẻ siêu tốc","bundleName":"Sicbo4","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba26","name":"Bầu Cua VIP","bundleName":"PrawnCrab1","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Saba3","name":"Bầu Cua","bundleName":"PrawnCrab2","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Sicbo5","name":"Trên 7 dưới 7","bundleName":"WebView","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Card2","name":"Black Jack","bundleName":"","card":{"type":"mini"},"category":0,"isShow":true},{"code":"UpDown1","name":"Cao thấp","bundleName":"UpDown1","card":{"type":"mini"},"category":0,"isShow":true},{"code":"Poker2","name":"Poker 2","bundleName":"WebView","card":{"type":"mini"},"category":0,"isShow":true},{"code":"FanTan5","name":"Xóc đĩa tứ linh","bundleName":"FanTan5","card":{"type":"full"},"category":0,"isShow":true},{"code":"PrawnCrab4","name":"Bầu Cua Lộc Thú","bundleName":"PrawnCrab4","card":{"type":"full"},"category":0,"isShow":true},{"code":"Slot1","name":"Brazil bomba","bundleName":"","card":{"type":"full"},"category":4,"isShow":true},{"code":"Slot10","name":"Aldo’s Journey","bundleName":"Slot10","card":{"type":"full"},"category":4,"isShow":true},{"code":"WebView1","name":"AE Sexy","bundleName":"WebView","card":{"type":"mini"},"category":2,"isShow":true},{"code":"WebView2","name":"Dream Gaming","bundleName":"WebView","card":{"type":"mini"},"category":2,"isShow":true},{"code":"WebView4","name":"Pragmatic Casino","bundleName":"WebView","card":{"type":"mini"},"category":2,"isShow":true},{"code":"WebView15","name":"MT Casino","bundleName":"WebView","card":{"type":"mini"},"category":2,"isShow":true},{"code":"Lottery1","name":"Lô đề 3 miền","bundleName":"WebView","card":{"type":"mini"},"category":3,"isShow":true},{"code":"Lottery2","name":"Lô đề Siêu tốc","bundleName":"WebView","card":{"type":"mini"},"category":3,"isShow":true},{"code":"Poker1","name":"Poker 3D","bundleName":"","card":{"type":"mini"},"category":0,"isShow":true},{"code":"WebView16","name":"CQ9","bundleName":"WebView","card":{"type":"full"},"category":2,"isShow":false},{"code":"WebView20","name":"Micro Gaming","bundleName":"WebView","card":{"type":"mini"},"category":2,"isShow":false},{"code":"WebView22","name":"PlayTech","bundleName":"WebView","card":{"type":"mini"},"category":2,"isShow":false},{"code":"Baccarat2","name":"Baccarat","bundleName":"WebView","card":{"type":"mini"},"category":0,"isShow":false}]}
+{
+  "configVersion": "2.0.0",
+  "updatedAt": "2026-12-13T08:21:50.999Z",
+  "lobby": {
+    "name": "ZALO88",
+    "code": "Lobby_Zalo88",
+    "network": {
+      "server": {
+        "ja": "zalo88kr.com",
+        "ko": "zalo88kr.com",
+        "dev": "dev.com"
+      },
+      "apiPrefix": "v1"
+    }
+  },
+  "domain": {
+    "bundles": "https://cdn.cyphergames.casino/remote",
+    "bundleMode": "folder"
+  },
+  "cards": [
+    {
+      "code": "Sicbo7",
+      "name": "Tài xỉu thường không nổ hũ",
+      "bundleName": "Sicbo7",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Sicbo1",
+      "name": "Tài xỉu MD5 cân cửa",
+      "bundleName": "Sicbo1",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "DragonTiger3",
+      "name": "Rồng hổ tứ linh",
+      "bundleName": "DragonTiger3",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Baccarat1",
+      "name": "Baccarat Cào",
+      "bundleName": "Baccarat1",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "WebView3",
+      "name": "Evolution Gaming",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 2,
+      "isShow": true
+    },
+    {
+      "code": "FanTan2",
+      "name": "Xóc đĩa VIP",
+      "bundleName": "FanTan2",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "PrawnCrab1",
+      "name": "Bầu Cua Vip",
+      "bundleName": "PrawnCrab1",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "WebView6",
+      "name": "Saba Sports",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 1,
+      "isShow": true
+    },
+    {
+      "code": "WebView7",
+      "name": "SBO Bet",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 1,
+      "isShow": true
+    },
+    {
+      "code": "WebView19",
+      "name": "Bóng 88 (Saba)",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 1,
+      "isShow": true
+    },
+    {
+      "code": "Fish1",
+      "name": "Bắn cá",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Aviator1",
+      "name": "Aviator",
+      "bundleName": "Aviator1",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "WebView5",
+      "name": "Đá Gà",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 2,
+      "isShow": true
+    },
+    {
+      "code": "WebView23",
+      "name": "Jili",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 2,
+      "isShow": true
+    },
+    {
+      "code": "FanTan1",
+      "name": "Xóc đĩa",
+      "bundleName": "FanTan1",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "PrawnCrab2",
+      "name": "Bầu Cua mini",
+      "bundleName": "PrawnCrab2",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Plinko1",
+      "name": "Plinko X",
+      "bundleName": "Plinko1",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba10",
+      "name": "Cào Baccarat",
+      "bundleName": "Baccarat1",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Card1",
+      "name": "Đỏ đen 3 lá",
+      "bundleName": "Card1",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba2",
+      "name": "Xóc Đĩa",
+      "bundleName": "FanTan1",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba22",
+      "name": "Xóc Đĩa VIP",
+      "bundleName": "FanTan2",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "FanTan4",
+      "name": "Xóc đĩa 3 xu",
+      "bundleName": "FanTan4",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba9",
+      "name": "Xóc Đĩa Mini",
+      "bundleName": "",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba28",
+      "name": "Xóc Đĩa Đối Kháng",
+      "bundleName": "",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba25",
+      "name": "Tài Xỉu Sic Bo",
+      "bundleName": "",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Sicbo4",
+      "name": "Chẵn lẻ siêu tốc",
+      "bundleName": "Sicbo4",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba26",
+      "name": "Bầu Cua VIP",
+      "bundleName": "PrawnCrab1",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Saba3",
+      "name": "Bầu Cua",
+      "bundleName": "PrawnCrab2",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Sicbo5",
+      "name": "Trên 7 dưới 7",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Card2",
+      "name": "Black Jack",
+      "bundleName": "",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "UpDown1",
+      "name": "Cao thấp",
+      "bundleName": "UpDown1",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Poker2",
+      "name": "Poker 2",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "FanTan5",
+      "name": "Xóc đĩa tứ linh",
+      "bundleName": "FanTan5",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "PrawnCrab4",
+      "name": "Bầu Cua Lộc Thú",
+      "bundleName": "PrawnCrab4",
+      "card": {
+        "type": "full"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "Slot1",
+      "name": "Brazil bomba",
+      "bundleName": "",
+      "card": {
+        "type": "full"
+      },
+      "category": 4,
+      "isShow": true,
+      "isMaintenance": true
+    },
+    {
+      "code": "Slot10",
+      "name": "Aldo’s Journey",
+      "bundleName": "Slot10",
+      "card": {
+        "type": "full"
+      },
+      "category": 4,
+      "isShow": true,
+      "isMaintenance": true
+    },
+    {
+      "code": "WebView1",
+      "name": "AE Sexy",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 2,
+      "isShow": true
+    },
+    {
+      "code": "WebView2",
+      "name": "Dream Gaming",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 2,
+      "isShow": true
+    },
+    {
+      "code": "WebView4",
+      "name": "Pragmatic Casino",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 2,
+      "isShow": true
+    },
+    {
+      "code": "WebView15",
+      "name": "MT Casino",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 2,
+      "isShow": true
+    },
+    {
+      "code": "Lottery1",
+      "name": "Lô đề 3 miền",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 3,
+      "isShow": true
+    },
+    {
+      "code": "Lottery2",
+      "name": "Lô đề Siêu tốc",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 3,
+      "isShow": true
+    },
+    {
+      "code": "Poker1",
+      "name": "Poker 3D",
+      "bundleName": "",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": true
+    },
+    {
+      "code": "WebView16",
+      "name": "CQ9",
+      "bundleName": "WebView",
+      "card": {
+        "type": "full"
+      },
+      "category": 2,
+      "isShow": false
+    },
+    {
+      "code": "WebView20",
+      "name": "Micro Gaming",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 2,
+      "isShow": false
+    },
+    {
+      "code": "WebView22",
+      "name": "PlayTech",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 2,
+      "isShow": false
+    },
+    {
+      "code": "Baccarat2",
+      "name": "Baccarat",
+      "bundleName": "WebView",
+      "card": {
+        "type": "mini"
+      },
+      "category": 0,
+      "isShow": false
+    }
+  ]
+}
