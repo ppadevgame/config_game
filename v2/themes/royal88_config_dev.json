@@ -256,18 +256,18 @@
         "type": "full"
       },
       "category": 4,
-      "isShow": true,
+      "isShow": false,
       "isMaintenance": true
     },
     {
       "code": "Slot10",
       "name": "Aldo’s Journey",
-      "bundleName": "Slot10",
+      "bundleName": "",
       "card": {
         "type": "full"
       },
       "category": 4,
-      "isShow": true,
+      "isShow": false,
       "isMaintenance": true
     },
     {
