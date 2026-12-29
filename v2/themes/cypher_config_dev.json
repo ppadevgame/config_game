@@ -1,0 +1,306 @@
+{
+    "configVersion": "2.0.0",
+    "updatedAt": "2026-12-13T08:21:50.999Z",
+    "lobby": {
+        "name": "Client Cypher",
+        "code": "Lobby_Cypher",
+        "network": {
+            "defaultServer": "dev",
+            "domainServer": {},
+            "server": {
+                "ja": "zalo88kr.com",
+                "ko": "zalo88kr.com",
+                "dev": "dev.dichung.app"
+            },
+            "hosts": {
+                "dev": {
+                    "core": "6688-dev.dichung.app",
+                    "gateway": "6688-dev.dichung.app",
+                    "live": "6688-dev.dichung.app",
+                    "sicbo1": "6681-dev.dichung.app",
+                    "sicbo2": "6682-dev.dichung.app",
+                    "sicbo3": "6683-dev.dichung.app",
+                    "sicbo4": "6684-dev.dichung.app",
+                    "sicbo6": "6686-dev.dichung.app",
+                    "sicbo7": "6687-dev.dichung.app",
+                    "prawncrab1": "6671-dev.dichung.app",
+                    "prawncrab2": "6672-dev.dichung.app",
+                    "prawncrab4": "6674-dev.dichung.app",
+                    "fantan1": "6661-dev.dichung.app",
+                    "fantan2": "6662-dev.dichung.app",
+                    "fantan3": "6663-dev.dichung.app",
+                    "fantan4": "6664-dev.dichung.app",
+                    "fantan5": "6665-dev.dichung.app",
+                    "aviator1": "6601-dev.dichung.app",
+                    "aviator2": "6602-dev.dichung.app",
+                    "baccarat1": "6641-dev.dichung.app",
+                    "card1": "6621-dev.dichung.app",
+                    "dragontiger3": "6613-dev.dichung.app",
+                    "gold1": "6551-dev.dichung.app",
+                    "lottery1": "6691-dev.dichung.app",
+                    "plinko1": "6561-dev.dichung.app",
+                    "slot1": "6501-dev.dichung.app",
+                    "slot10": "6510-dev.dichung.app",
+                    "updown1": "6571-dev.dichung.app"
+                }
+            },
+            "apiPrefix": "v1"
+        }
+    },
+    "domain": {
+        "bundles": "https://cdn.cyphergames.casino/remote",
+        "bundleMode": "folder"
+    },
+    "cards": [
+        {
+            "code": "Slot1",
+            "name": "Brazil Bomba",
+            "bundleName": "Slot1",
+            "card": {
+                "type": "full"
+            },
+            "category": 4,
+            "isShow": true
+        },
+        {
+            "code": "Slot10",
+            "name": "Aldo’s Journey",
+            "bundleName": "Slot10",
+            "card": {
+                "type": "full"
+            },
+            "category": 4,
+            "isShow": true
+        },
+        {
+            "code": "Sicbo7",
+            "name": "Tài xỉu",
+            "bundleName": "Sicbo7",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Sicbo1",
+            "name": "Tài xỉu MD5 cân cửa",
+            "bundleName": "Sicbo1",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "DragonTiger3",
+            "name": "Rồng hổ tứ linh",
+            "bundleName": "DragonTiger3",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "PrawnCrab4",
+            "name": "Bầu cua lộc thú",
+            "bundleName": "PrawnCrab4",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "FanTan5",
+            "name": "Xóc đĩa tứ linh",
+            "bundleName": "FanTan5",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Baccarat1",
+            "name": "Baccarat cào",
+            "bundleName": "Baccarat1",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Aviator1",
+            "name": "Aviator",
+            "bundleName": "Aviator1",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Lottery1",
+            "name": "Lô đề 3 miền",
+            "bundleName": "Lottery1",
+            "card": {
+                "type": "full"
+            },
+            "category": 3,
+            "isShow": true
+        },
+        {
+            "code": "FanTan2",
+            "name": "Xóc đĩa VIP",
+            "bundleName": "FanTan2",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "PrawnCrab1",
+            "name": "Bầu cua VIP",
+            "bundleName": "PrawnCrab1",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Sicbo2",
+            "name": "Tài xỉu MD5",
+            "bundleName": "Sicbo2",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Sicbo3",
+            "name": "Tài xỉu nổ hũ",
+            "bundleName": "Sicbo3",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Sicbo4",
+            "name": "Chẵn lẻ siêu tốc",
+            "bundleName": "Sicbo4",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Sicbo6",
+            "name": "Sicbo",
+            "bundleName": "Sicbo6",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "FanTan1",
+            "name": "Xóc đĩa",
+            "bundleName": "FanTan1",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "FanTan3",
+            "name": "Xóc đĩa",
+            "bundleName": "FanTan3",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "FanTan4",
+            "name": "Xóc đĩa 3 xu",
+            "bundleName": "FanTan4",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "PrawnCrab2",
+            "name": "Bầu cua mini",
+            "bundleName": "PrawnCrab2",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Card1",
+            "name": "Đỏ đen 3 lá",
+            "bundleName": "Card1",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "UpDown1",
+            "name": "Cao thấp",
+            "bundleName": "UpDown1",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Plinko1",
+            "name": "Plinko",
+            "bundleName": "Plinko1",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Gold1",
+            "name": "Đào vàng",
+            "bundleName": "Gold1",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Aviator2",
+            "name": "Avia Master",
+            "bundleName": "Aviator2",
+            "card": {
+                "type": "mini"
+            },
+            "category": 0,
+            "isShow": true
+        }
+    ]
+}
