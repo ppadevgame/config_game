@@ -41,7 +41,8 @@
                     "plinko1": "6561-dev.dichung.app",
                     "slot1": "6501-dev.dichung.app",
                     "slot10": "6510-dev.dichung.app",
-                    "updown1": "6571-dev.dichung.app"
+                    "updown1": "6571-dev.dichung.app",
+                    "poker1": "2567-dev.dichung.app"
                 }
             },
             "apiPrefix": "v1"
@@ -126,6 +127,16 @@
             "code": "Baccarat1",
             "name": "Baccarat cào",
             "bundleName": "Baccarat1",
+            "card": {
+                "type": "full"
+            },
+            "category": 0,
+            "isShow": true
+        },
+        {
+            "code": "Poker1",
+            "name": "Poker Texas",
+            "bundleName": "Poker1",
             "card": {
                 "type": "full"
             },
